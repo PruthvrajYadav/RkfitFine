@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/RkfitFine/static/css/main.ebdf1d71.css",
+    "main.js": "/RkfitFine/static/js/main.9c04b76b.js",
+    "index.html": "/RkfitFine/index.html",
+    "main.ebdf1d71.css.map": "/RkfitFine/static/css/main.ebdf1d71.css.map",
+    "main.9c04b76b.js.map": "/RkfitFine/static/js/main.9c04b76b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ebdf1d71.css",
+    "static/js/main.9c04b76b.js"
+  ]
+}
